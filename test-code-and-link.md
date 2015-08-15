@@ -16,6 +16,25 @@ This is [an example][id] reference-style link.
 This is [an example] [id] reference-style link.  
 [id]: http://example.com/  "Optional Title Here"  
 
+
+*single asterisks*
+
+_single underscores_
+
+**double asterisks**
+
+__double underscores__
+
+<em>single asterisks</em>
+
+<em>single underscores</em>
+
+<strong>double asterisks</strong>
+
+<strong>double underscores</strong>
+
+
+
 I get 10 times more traffic from [Google] [1] than from
 [Yahoo] [2] or [MSN] [3].
 
