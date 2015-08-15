@@ -7,3 +7,7 @@ Here is an example of AppleScript:
     <div class="footer">
         &copy; 2004 Foo Corporation
     </div>
+
+This is [an example](http://example.com/ "Title") inline link.
+
+[This link](http://example.net/) has no title attribute.
