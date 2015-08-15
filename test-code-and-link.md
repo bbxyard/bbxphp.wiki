@@ -8,6 +8,9 @@ Here is an example of AppleScript:
         &copy; 2004 Foo Corporation
     </div>
 
+Use the `printf()` function.
+``Use the printf(`) function.``
+
 This is [an example](http://example.com/ "Title") inline link.  
 [This link](http://example.net/) has no title attribute.  
 See my [About](/about/) page for details. 
